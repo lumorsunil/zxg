@@ -2,12 +2,8 @@
     .name = .zxg,
     .version = "0.0.0",
     .fingerprint = 0x9217339116519834, // Changing this has security and trust implications.
-    .minimum_zig_version = "0.14.1",
+    .minimum_zig_version = "0.15.1",
     .dependencies = .{
-        .raylib_zig = .{
-            .url = "git+https://github.com/Not-Nik/raylib-zig#3bf08a304cfe2baf839705063ff999b8d8bc8c54",
-            .hash = "raylib_zig-5.6.0-dev-KE8REKAqBQAQugfCOjYYVRFOi7iaEJK1EMDcRUq8AOm2",
-        },
         .uuid = .{
             .url = "git+https://github.com/r4gus/uuid-zig#9d66e23e32cd7208d1becb4fd9352f8a27f89551",
             .hash = "uuid-0.3.0-oOieIYF1AAA_BtE7FvVqqTn5uEYTvvz7ycuVnalCOf8C",
@@ -17,8 +13,12 @@
             .hash = "N-V-__8AACTQXgAgwqJh8BSZq1IsB6RQWxU1E1Z2KyVMrayV",
         },
         .zgui = .{
-            .url = "git+https://github.com/zig-gamedev/zgui#21dcc288ac5ee70b1fca789d53a06d5c49d51e5e",
-            .hash = "zgui-0.6.0-dev--L6sZKTBaADLHp09LtUUifdfFpsczwbnyH7r2ajfVPuJ",
+            .url = "git+https://github.com/lumorsunil/zgui#07d18fd843dd8a34fc282a8de2edc8be758d8e28",
+            .hash = "zgui-0.6.0-dev--L6sZHaAaQBTdZODkCmCPKwUXcV7lbOPyF3FyPed7mO-",
+        },
+        .raylib_zig = .{
+            .url = "git+https://github.com/raylib-zig/raylib-zig#178530d5f5e654d9eb1d7a79e3fbfbd931e26163",
+            .hash = "raylib_zig-5.6.0-dev-KE8REKo6BQDt6jBeo3ODV5g9kzo2IRfJARkaN0kXtC2T",
         },
     },
     .paths = .{
