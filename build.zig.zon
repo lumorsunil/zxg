@@ -2,23 +2,23 @@
     .name = .zxg,
     .version = "0.0.0",
     .fingerprint = 0x9217339116519834, // Changing this has security and trust implications.
-    .minimum_zig_version = "0.15.1",
+    .minimum_zig_version = "0.16.0",
     .dependencies = .{
         .uuid = .{
-            .url = "git+https://github.com/r4gus/uuid-zig#9d66e23e32cd7208d1becb4fd9352f8a27f89551",
-            .hash = "uuid-0.3.0-oOieIYF1AAA_BtE7FvVqqTn5uEYTvvz7ycuVnalCOf8C",
+            .url = "git+https://github.com/r4gus/uuid-zig#3782b382b233d11c16a0e24ceab5ef59aa3b6cfd",
+            .hash = "uuid-0.4.0-oOieIfeAAAAecKs4QxqTIvEJwY2mG4270EDBBZ1qR0JW",
         },
         .rlimgui = .{
-            .url = "git+https://github.com/raylib-extras/rlImGui#b35d55ade48f2af579f6a1c22bbf68fe3252caf0",
-            .hash = "N-V-__8AACTQXgAgwqJh8BSZq1IsB6RQWxU1E1Z2KyVMrayV",
+            .url = "git+https://github.com/raylib-extras/rlImGui#286e11acd6c785004c9550c7ed3762add2ae3d47",
+            .hash = "N-V-__8AAKW_iQAqIz0VKzpwDjcutAHrY1MFFrQFYuTrihyz",
         },
         .zgui = .{
             .url = "git+https://github.com/lumorsunil/zgui#07d18fd843dd8a34fc282a8de2edc8be758d8e28",
             .hash = "zgui-0.6.0-dev--L6sZHaAaQBTdZODkCmCPKwUXcV7lbOPyF3FyPed7mO-",
         },
         .raylib_zig = .{
-            .url = "git+https://github.com/raylib-zig/raylib-zig#178530d5f5e654d9eb1d7a79e3fbfbd931e26163",
-            .hash = "raylib_zig-5.6.0-dev-KE8REKo6BQDt6jBeo3ODV5g9kzo2IRfJARkaN0kXtC2T",
+            .url = "git+https://github.com/raylib-zig/raylib-zig#4b6a05cd102d51f00523dd5c5e18e628df359d20",
+            .hash = "raylib_zig-5.6.0-dev-KE8REKNmBQDek2Sz27ULioxYpY9IYR0K0CeIC-iJRLCI",
         },
     },
     .paths = .{
